@@ -1,6 +1,6 @@
-# INET4031 Module 4 Lab 4
+# INET4031 - Module 4 - Lab 4 - Part 6
 
-These instructions are for Part 6 of Lab 4.  Please see Module 4 Lab 4 on Canvas for Steps 1 through 5.
+These instructions are for **Part 6** of Lab 4.  Please see Module 4 Lab 4 on Canvas for Steps 1 through 5.
 
 What if you aren't nearby the computer you need to work on?
 
