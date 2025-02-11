@@ -20,7 +20,7 @@ Using the browser of your choice, open the HTML file.  Here is an example using 
 
 Review the website code and also interact with the buttons on the webpage.
 
-LAB 4 - PART 6 - STEP 3 - SUBMISSION ITEM #3
+## LAB 4 - PART 6 - STEP 3 - SUBMISSION ITEM #3
 
 Submit a screenshot of the webpage loaded in a browser on your laptop.
 
