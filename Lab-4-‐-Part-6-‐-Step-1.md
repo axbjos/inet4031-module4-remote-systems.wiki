@@ -12,7 +12,7 @@ Login to the Ubuntu Linux Server located at:
 
 From your computer's terminal prompt:
 
-ssh <yourusername>@66.41.52.227
+ssh yourusername@66.41.52.227
 
 A **username/password** has been created for you.
 
