@@ -17,4 +17,4 @@ Once updated run the appropriate "git" command to add, commit, and push the chan
 
 ## LAB 4 - PART 6 - SUBMISSION ITEM #4
 
-Add a screen shot of your update web page displayed in your browser.
+Add a screen shot of your updated web page displayed in your browser.
