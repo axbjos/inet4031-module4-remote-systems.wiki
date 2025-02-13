@@ -26,12 +26,14 @@ Submit a screenshot of the webpage loaded in a browser on your laptop.
 
 Write a short paragraph that explains the following:
 
-The webpage isn't a webpage on the internet.  It was on your computer. Think for a moment that you could open up a .html on your computer using a browser. What does this imply?  What is an .html file?  What does the browser do with it?
+The webpage isn't a webpage on the internet.  It was on your computer. Think for a moment about what you just did. That you could open up a .html file on your computer using a browser. What does this imply?  So what is an .html file?  What does the browser do with it?  Does it matter where an .html file is at?
+
+This webpage has both HTML and Javascript "snippets."
 
 Give a brief explanation of how the buttons use Javascript to turn the lightbulb on and off.
 
-In this webpage which code is "declarative" - in other words declares how something should look - the user has no control over it (a user viewing the website can't make the Heading bigger for example).  Which code is "imperative" - the user can interact with it and alter what is displayed on the webpage.
+In this webpage which code is "declarative" - in other words "declares" how something should look - the user has no control over it (a user viewing the website can't make the Heading bigger for example).  Which code is "imperative" - the user can interact with it and alter what is displayed on the webpage.
 
 Where is all this code running? What is running it?
 
-
+You don't have to answer every single question asked above.  Those are just prompts, to give you an idea of what to write about in your answer. 
