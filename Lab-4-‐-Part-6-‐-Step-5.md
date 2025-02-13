@@ -2,7 +2,7 @@ Please follow these video instructions to complete this step.
 
 Doing something a little different and hosting this video on Canvas.
 
-In course website, navigate to the "Media Gallery" link on the left and you should see the video for Module 4 Lab 4 Part 6 Step 5.
+Go back to the Canvas course website, navigate to the "Media Gallery" link on the left and you should see the video for Module 4 Lab 4 Part 6 Step 5.
 
 Follow along and submit what I ask form
 
