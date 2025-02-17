@@ -12,10 +12,10 @@ inet4031-lab4-website
 
 Once created, clone the repository down to your laptop using the "git clone" command.  Again use Lab 2 as a guide.
 
-Now also clone the Module 4 repository as well.
+Now also clone the Instructor's Module 4 repository as well.
 
 ```
-git clone git@github.com:axbjos/inet4031-module4-remote-systems.git
+https://github.com/axbjos/inet4031-module4-remote-systems.git
 ```
 
 "cd" into the Module 4 directory and view the files.  You should see the files: README.md, webpagewithjs.html, and two "gif" files
