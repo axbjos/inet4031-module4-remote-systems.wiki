@@ -15,7 +15,7 @@ Once created, clone the repository down to your laptop using the "git clone" com
 Now also clone the Instructor's Module 4 repository as well.
 
 ```
-https://github.com/axbjos/inet4031-module4-remote-systems.git
+git clone https://github.com/axbjos/inet4031-module4-remote-systems.git
 ```
 
 "cd" into the Module 4 directory and view the files.  You should see the files: README.md, webpagewithjs.html, and two "gif" files
