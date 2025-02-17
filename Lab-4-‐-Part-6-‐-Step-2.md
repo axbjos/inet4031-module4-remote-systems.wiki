@@ -32,4 +32,4 @@ Follow instructions to add/commit/push this code to your online GitHub inet4031-
 
 Screenshot the command you used to copy the file from the Instructor's Module 4 repo to your Lab 4 repo - and add it to your document.
 
-Add the URL to your newly created GitHub repo above.  Make sure the requested files are in it.  The repo needs the files from the instructor's repo to get full credit.
+Add the URL to your newly created GitHub repo to your submission document as well.  Make sure the requested files are in it.  The repo needs the files from the instructor's repo to get full credit.
