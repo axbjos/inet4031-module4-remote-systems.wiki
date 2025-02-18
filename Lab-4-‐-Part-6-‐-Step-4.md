@@ -1,6 +1,8 @@
 ## Customize the Web Page
 
-Please update the webpage .html file in your repo to be unique to you.
+In this step you will update the HTML/JavaScript file you copied from the Module 4 repo into your own.
+
+Please update the .html file in your repo so it is unique to you.
 
 REQUIRED:
 
